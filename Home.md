@@ -1,0 +1,2 @@
+Welcome to the WebHookTest wiki!
+This is solely for testing purpose
